@@ -39,7 +39,7 @@ comfortably on a phone or e-reader, or print it.
 | File | Description |
 |---|---|
 | [**EPUB**](https://github.com/djstout/world-and-the-individual/releases/latest/download/The.World.and.the.Individual.epub) | For a phone, tablet or e-reader: Apple Books, KOReader, Kobo, Moon+ Reader, ReadEra, Thorium and others. This is the edition at its best: the notes pop up, and every page number in the Index is a link. |
-| [**PDF**](https://github.com/djstout/world-and-the-individual/releases/latest/download/The.World.and.the.Individual.pdf) | For a computer, or for printing: 844 pages at 6 × 9 inches, with every link working. |
+| [**PDF**](https://github.com/djstout/world-and-the-individual/releases/latest/download/The.World.and.the.Individual.pdf) | For a computer, or for printing: 845 pages at 6 × 9 inches, with every link working. |
 | [**MOBI**](https://github.com/djstout/world-and-the-individual/releases/latest/download/The.World.and.the.Individual.mobi) | For a Kindle: its web browser downloads this file straight to the Kindle (a Kindle's browser will not download an EPUB). It reads like the EPUB, with the same links and notes. |
 
 ### The original book
