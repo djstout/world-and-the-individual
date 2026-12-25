@@ -1,0 +1,39 @@
+0.1055 0.0669 0.1558 0.0828	516
+0.3342 0.0640 0.7111 0.0800	SUPPLEMENTARY ESSAY
+0.1026 0.0992 0.9527 0.1285	whole number r, however large. Then, in the ideal class of
+0.1026 0.1203 0.9501 0.1498	objects called whole numbers, there is a determinate even
+0.1030 0.1467 0.9497 0.1657	number which occupies the rth place in the series of even
+0.1028 0.1669 0.9499 0.1914	numbers, when the latter are arranged according to their sizes,
+0.1030 0.1903 0.9523 0.2108	beginning with 2. There is equally a prime number, occupy-
+0.1005 0.2108 0.9497 0.2311	ing the rth place in a similarly ordered series of primes; and
+0.1028 0.2302 0.9499 0.2546	a square number occupying the rth place in a similarly ordered
+0.1030 0.2544 0.9497 0.2747	series of square numbers; and a cube occupying the rth place
+0.1005 0.2746 0.9497 0.2951	in a like arrangement of cubes; and an rth member in any
+0.1030 0.2980 0.9548 0.3183	particular series of numbers of the form a", where n is any de-
+0.1030 0.3182 0.9497 0.3402	terminate whole number, and a is taken, in succession, as 1,
+0.1030 0.3401 0.9523 0.3620	2, 3, ete. As all these things hold true for any r, however
+0.1005 0.3619 0.9497 0.3838	large, we can say, in general, that every whole number r has
+0.1005 0.3837 0.9523 0.4041	its correspondent rth member in any of the supposed series
+0.1030 0.4055 0.9497 0.4259	of systematically selected whole numbers, — even numbers,
+0.1030 0.4273 0.9523 0.4477	primes, square numbers, cubes, or what you will. But these
+0.1030 0.4476 0.9523 0.4681	various selected systems are such that each of them forms only
+0.1030 0.4694 0.9523 0.4899	a portion of the entire series of whole numbers. So that the
+0.1030 0.4912 0.9523 0.5117	whole series, taken as given, is in infinitely numerous ways
+0.1030 0.5130 0.9497 0.5335	capable of being put in a one-to-one relation to one of its own
+0.1024 0.5324 0.3450 0.5553	constituent parts.
+0.1332 0.5552 0.9497 0.5771	I doubt not that this very fact might appear, at first blush,
+0.1030 0.5755 0.9548 0.5974	to bring out a manifest "contradiction" in the very con-
+0.1030 0.5944 0.9523 0.6178	ception of the "totality" of the whole numbers taken as
+0.1004 0.6174 0.9499 0.6415	"given." But closer examination will show, as Couturat,
+0.1030 0.6409 0.9523 0.6628	Cantor, and the other authors here concerned (since Bolzano)
+0.1030 0.6613 0.9523 0.6861	have repeatedly pointed out, that the "contradiction" in ques-
+0.1028 0.6829 0.9524 0.7075	tion is really a contradiction only of the well-known nature of
+0.1030 0.7063 0.9523 0.7254	any finite collection. It was of such collections that the
+0.1030 0.7253 0.9523 0.7485	axiom, "The whole is greater than the part," was first asserted.
+0.1053 0.7458 0.9526 0.7704	And of such collections alone is it with absolute generality true.
+0.1030 0.7703 0.9523 0.7922	Take any finite collection of whole numbers, however large;
+0.1028 0.7900 0.9525 0.8146	and then indeed the assertion of any of the foregoing one-to-one
+0.1030 0.8139 0.9523 0.8358	correspondences of the whole, with a mere part of itself, breaks
+0.1053 0.8338 0.9524 0.8581	down. But let us once see that taking any number r, however
+0.1030 0.8546 0.9523 0.8765	large, we can find the corresponding rth member in any of the
+0.1053 0.8761 0.9524 0.9018	ordered series of primes, squares, ete., and then we shall also

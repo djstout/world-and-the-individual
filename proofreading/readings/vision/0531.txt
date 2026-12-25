@@ -1,0 +1,40 @@
+SUPPLEMENTARY ESSAY
+511
+constituent (or proper) part of itself; in the contrary case
+S is called a 'finite' system.
+"Theorem. — There exist infinite systems.1
+"Proof. — My own realm of thoughts (meine Gedankenwelt),
+i.e. the totality s, of all things that can be objects of my
+thought, is infinite. For if s is an element of S, it follows
+that the thought s', viz., the thought, That s can be object of my
+thought, is itself an element of S. If one views s' as the image
+(or representative) of the element s, the representation S' of
+the system S, which is hereby defined, has the character that
+the representation S'is a constituent portion (echter Theil) of
+S, since there are elements in S (for example, my own Ego) (?)
+which are different from every such thought s'
+', and which are,
+therefore, not contained in S'. Finally, it is plain that if
+a and b are different elements of S, their images, a' and b'are
+also different, so that the representation of S is distinet
+(deutlich) and similar. It follows that S [by definition], is
+infinite."
+Here, as we observe, the infinity of an ideal system is de-
+fined, and in a special case proved, without making any
+explicit reference to the number of its elements. That this
+number, negatively viewed, turns out to be no finite number,
+that is, to be that of a multitude with no last term, is
+for Dedekind a result to be later proved, — a secondary con-
+sequence of the infinity as first defined. The proof that my
+Gedankenwelt is infinite, is thus not my negative powerless-
+ness to find the last term, but my positive power to image
+each of my thoughts s, by a new and reflective thought s. It
+is the finite, and not the infinite, that here appears as the ob-
+ject negatively definable. For a finite system is one that
+cannot be adequately represented through a one-to-one cor-
+respondence with one of its own constituent parts.?In any
+1 Es giebt unendliche Systeme. Es giebt, is of course here used to
+express existence within the realm of consistent mathematical definitions.
+The conception of Being in question is the Third Conception of our own
+list.
+2 That the finite and infinite here quite change places is pointed out in

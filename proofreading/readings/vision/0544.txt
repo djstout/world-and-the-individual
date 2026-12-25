@@ -1,0 +1,39 @@
+524
+SUPPLEMENTARY ESSAY
+will also be true that fi(n) will contain a second series fz(n),
+similarly related to fi(n); and so on without end.
+We have illustrated this truth. We now need to devel-
+ope it for any and every series of f(n), however arbitrary.
+Consider, then, the values of f(n) as a part of the original
+number-series. These values of f(n) form an image or repre-
+sentative of the whole number-series in such wise that if r be
+a whole number appropriately chosen, some one value of f(n),
+say the value that corresponds to the number p in the original
+series, or, in other words, the pth value of f(n), is r. But
+since f(n) images the whole of the original number-series, it
+must contain, as a part of itself, a representation of its own
+self as it is in that number-series. In this representation,
+fi(n), there is again a first member, a second member, and so
+on.
+Now we can indeed speak of the series fi(n) as "derived
+from"f(n) by a second and relatively new operation. But,
+as a fact, the very operation which defines the series f(n)
+already predetermines fi(n), and no really second, or new
+operation is needed. For if every whole number has its cor-
+respondent, or "image," in f(n), then, for that very reason,
+every separate "image," being, by hypothesis, a whole num-
+ber, has again, in f(n), its own image; and this image again
+its own image, and so on without end. Merely to observe
+these images of images, already present in f(n), is to observe,
+in succession, the various members of the series fi(n). The
+law of the formation of fi(n) is already determined, then,
+when f(n) is written, no matter how arbitrary f(n) itself
+may be.
+In particular, let p be any whole number, and suppose that,
+according to the original self-representation of the numbers,
+J(p) =". Then r also will have its image in the series f(n).
+Let that image be called f(v). Then f(r)=f(f(p)), is at once
+defined as fi(p), that is, as that value which fi(n) takes when
+n =p, or as the image of the image of p. It is easy to see
+that fi(p) is the pth value, in serial order, of the series fi(n).
+At the same time, since fi(p) = f(r), and since f(r) occupies,

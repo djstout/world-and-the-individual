@@ -1,0 +1,32 @@
+450 NATURE, MAN, AND THE MORAL ORDER
+numbers you can select at pleasure a relatively very
+small sub-class, or part; viz., those whole numbers which
+are powers of 2, that is, 2 itself, as the first power, the
+square of 2, the cube of 2, and so on. You can then select
+another part ; viz., the whole numbers which are powers of 3 ;
+and a third part; viz., those which are powers of 5. You
+can suppose this process of selection carried on so that each
+one of the demonstrably infinite collection of prime num
+bers, 2, 3, 5, 7, 11, 13, etc., shall form the basis of a
+selection of a partial collection of whole numbers, viz.
+its own powers. Thus the powers of 7, of 11, of 13,
+and so on, would form a system of collections of whole
+numbers. Now consider these resulting partial collec
+tions of whole numbers. Each collection is precisely as
+infinite as the entire series of whole numbers. For
+2, or 3, or 5, or whatever other prime number you
+have taken, has a first power, a second power, a third
+power, and so on without end. For every whole num
+ber defines a new power of the prime numbers in ques
+tion. Each of the partial collections of whole numbers
+thus defined has, in consequence, one number to corre
+spond to every whole number without exception, namely,
+its first number, its second, its third, and so on without
+end. And yet no two of these partial collections con
+tain any whole numbers in common ; for no power of
+any prime number is equal to any power of another
+prime number. All of the partial collections contain
+nothing, however, but whole numbers ; and there are
+an infinity of these infinite partial collections, although
+each of them is, in its own internal complication, pre
+cisely equal to the whole from which they are all alike

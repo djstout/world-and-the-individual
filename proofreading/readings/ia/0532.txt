@@ -1,0 +1,40 @@
+512 SUPPLEMENTARY ESSAY
+case, the infinite multitude of the elements of S developes, for
+thought, out of the single positive purpose stated so sharply
+in Dedekind's definition.
+III. Further Illustrations of Self -Representative Systems of the
+Type here Defined
+This conception of a system that can be exactly represented
+or imaged, element for element, by one of its own constitu
+ent parts, has of course to meet the objection that such an idea
+appears, upon its face, paradoxical, even if it is not out and
+out self -contradictory. But before judging the conception, it
+is well to have in mind some illustrations of its range of ap
+plication. A comparison of these will show that, if self-cor-
+an interesting way by Professor Franz Meyer, in his Antrittsrede at
+Tiibingen entitled Zur Lehre vom Unendlichen (Tubingen, 1889). The
+same observation is made by Kerry in his comments upon Dedekind (in
+Kerry's before-cited Theorie der Grenzbegriffe, p. 49). Bolzano, who, in
+his Paradoxien des Unendlichen had much earlier reached a position in
+many ways near to that of Dedekind, proves the existence of the infinite
+in a closely similar, but less exact way. Schroeder, in his very elaborate
+essay in the Abhandlungen der Leopold. Carolinischen Akad. d. Natur-
+forscher for 1898, entitled Ueber Zwei Definitionem der Endlichkeit,
+insists indeed that this whole distinction between positive and negative
+definitions is, from the point of view of formal Logic, vain, and that Mr.
+Charles Peirce's definition of finite systems, given in the American
+Journal of Mathematics, Vol. 7, p. 202, while it is the polar opposite of
+Dedekind's definition of the Infinite, is, logically speaking, at once equiv
+alent to Dedekind's definition, and yet as positive as the latter, although
+Mr. Peirce, in the passage in question, starts from the finite, and not
+from the infinite. Schroeder seems to me quite right in regarding the
+distinction between essentially positive and essentially negative definitions
+as one for which a purely formal Logic has no place. But as a fact, the
+distinction in question, between what is positive and what is negative, has
+an import wholly metaphysical. Our interest in it here lies in the fact
+that if you begin, in Dedekind's way, with the positive concept of the
+Infinite, you need not presuppose the "externally given" Many, but
+may develope the multitude out of the internal meaning of a single purpose.
+Mr. Charles Peirce, in his parallel definition of finite systems, has first to
+presuppose them as given facts of experience. We, however, are seeking
+to develope the Many out of the One.

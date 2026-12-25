@@ -1,0 +1,36 @@
+SUPPLEMENTARY ESSAY 525
+in the series of values of f(ri) the rth place, while f(p), or r,
+occupies the rth place in the original number-series, one can
+say, in general, that the successive values of /i(?i) are num
+bers which occupy in f(n) places precisely corresponding to
+the places which the successive values of /(?i) themselves
+occupy in the original number-series. Thus the first member
+of f\(n) is that one amongst the members of the series of values
+of f(n) whose place in that series of values corresponds to the
+place in the original series of whole numbers which was occu
+pied by /(.?). The second member of fi(n) is, even so, that
+one amongst the series of values of f(n) which occupies the
+place in that series of values which /(#) occupies in the origi
+nal number-series. And, in general, if, to the whole number
+p, in the original number-series, there corresponded the num
+ber r, as the image of that number in the series called /(n),
+then thisjpth member of the series called /(?i) will have, as its
+image or representative in/^n), the number /(r), i.e. the value
+of f(n) when n = r. This number f(r) will constitute, of
+course, thepth member of fi(ri), and will occupy, in the series
+called f(n), the very same relative place which f(p) occupies
+in the original number-series.
+Precisely so, f±(ri) contains, as a part of itself, its own image
+as it is in/(n) and also as it is in the original series. And
+this new image may be called /2(n); and so on without end.1
+Hence, one process of self-representation inevitably determines
+an endless Kette altogether parallel to our series of maps
+within maps of England. The general structure and develop
+ment of any self-representative system of the present type
+have now been not only illustrated, but precisely defined and
+developed. Self-representation, of the type here in ques
+tion, creates, at one stroke, an infinite chain of self -represen
+tations within self -representations.
+1 On the properties of a Kette, see further in addition to Dedekind,
+Schroeder, in the latter's Algebra der Relative, in the 3d Vol. of his
+Logik, pp. 345-404. Compare Borel, op. cit., pp. 104-106.

@@ -1,0 +1,39 @@
+0.0879 0.0770 0.1432 0.0945	524
+0.3191 0.0770 0.6960 0.0930	SUPPLEMENTARY ESSAY
+0.0879 0.1162 0.9322 0.1381	will also be true that fi(n) will contain a second series fz(n),
+0.0879 0.1380 0.7613 0.1584	similarly related to fi(n); and so on without end.
+0.1181 0.1584 0.9372 0.1773	We have illustrated this truth. We now need to devel-
+0.0879 0.1802 0.9347 0.2020	ope it for any and every series of f(n), however arbitrary.
+0.0879 0.2020 0.9347 0.2225	Consider, then, the values of f(n) as a part of the original
+0.0854 0.2238 0.9372 0.2443	number-series. These values of f(n) form an image or repre-
+0.0854 0.2456 0.9347 0.2616	sentative of the whole number-series in such wise that if r be
+0.0854 0.2674 0.9322 0.2892	a whole number appropriately chosen, some one value of f(n),
+0.0854 0.2878 0.9347 0.3081	say the value that corresponds to the number p in the original
+0.0879 0.3081 0.9347 0.3299	series, or, in other words, the pth value of f(n), is r. But
+0.0854 0.3314 0.9347 0.3533	since f(n) images the whole of the original number-series, it
+0.0854 0.3532 0.9322 0.3721	must contain, as a part of itself, a representation of its own
+0.0852 0.3694 0.9326 0.3955	self as it is in that number-series. In this representation,
+0.0854 0.3953 0.9322 0.4172	fi(n), there is again a first member, a second member, and so
+0.0879 0.4215 0.1307 0.4331	on.
+0.1156 0.4389 0.9322 0.4578	Now we can indeed speak of the series fi(n) as "derived
+0.0851 0.4573 0.9300 0.4842	from"f(n) by a second and relatively new operation. But,
+0.0829 0.4825 0.9296 0.5029	as a fact, the very operation which defines the series f(n)
+0.0829 0.5029 0.9322 0.5247	already predetermines fi(n), and no really second, or new
+0.0854 0.5247 0.9347 0.5452	operation is needed. For if every whole number has its cor-
+0.0851 0.5434 0.9301 0.5721	respondent, or "image," in f(n), then, for that very reason,
+0.0854 0.5669 0.9347 0.5888	every separate "image," being, by hypothesis, a whole num-
+0.0854 0.5887 0.9296 0.6106	ber, has again, in f(n), its own image; and this image again
+0.0829 0.6105 0.9322 0.6324	its own image, and so on without end. Merely to observe
+0.0829 0.6323 0.9296 0.6542	these images of images, already present in f(n), is to observe,
+0.0829 0.6526 0.9322 0.6744	in succession, the various members of the series fi(n). The
+0.0826 0.6734 0.9300 0.6982	law of the formation of fi(n) is already determined, then,
+0.0829 0.6962 0.9322 0.7180	when f(n) is written, no matter how arbitrary f(n) itself
+0.0829 0.7180 0.1985 0.7369	may be.
+0.1153 0.7397 0.9299 0.7641	In particular, let p be any whole number, and suppose that,
+0.0827 0.7603 0.9299 0.7838	according to the original self-representation of the numbers,
+0.0854 0.7834 0.9296 0.8052	J(p) =". Then r also will have its image in the series f(n).
+0.0850 0.8014 0.9300 0.8289	Let that image be called f(v). Then f(r)=f(f(p)), is at once
+0.0826 0.8238 0.9299 0.8522	defined as fi(p), that is, as that value which fi(n) takes when
+0.0826 0.8457 0.9299 0.8717	n =p, or as the image of the image of p. It is easy to see
+0.0826 0.8665 0.9300 0.8928	that fi(p) is the pth value, in serial order, of the series fi(n).
+0.0850 0.8879 0.9275 0.9157	At the same time, since fi(p) = f(r), and since f(r) occupies,

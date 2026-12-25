@@ -1,0 +1,37 @@
+0.3266 0.0683 0.7060 0.0829	SUPPLEMENTARY ESSAY
+0.8894 0.0654 0.9447 0.0828	525
+0.0854 0.1076 0.9397 0.1279	in the series of values of f(n)the rth place, while f(p), orr,
+0.0854 0.1294 0.9397 0.1497	occupies the rth place in the original number-series, one can
+0.0854 0.1512 0.9422 0.1715	say, in general, that the successive values of fi(n) are num-
+0.0854 0.1730 0.9397 0.1933	bers which occupy in f(n) places precisely corresponding to
+0.0854 0.1932 0.9397 0.2137	the places which the successive values of f(n) themselves
+0.0854 0.2150 0.9422 0.2355	occupy in the original number-series. Thus the first member
+0.0854 0.2368 0.9397 0.2573	of fi(n) is that one amongst the members of the series of values
+0.0854 0.2586 0.9397 0.2791	of f(n) whose place in that series of values corresponds to the
+0.0854 0.2804 0.9422 0.3009	place in the original series of whole numbers which was occu-
+0.0854 0.3009 0.9422 0.3227	pied by f(1). The second member of fi(n) is, even so, that
+0.0854 0.3227 0.9422 0.3445	one amongst the series of values of f(n) which occupies the
+0.0879 0.3445 0.9422 0.3663	place in that series of values which f(2) occupies in the origi-
+0.0879 0.3663 0.9422 0.3881	nal number-series. And, in general, if, to the whole number
+0.0854 0.3894 0.9447 0.4099	p, in the original number-series, there corresponded the num-
+0.0879 0.4099 0.9397 0.4317	ber r, as the image of that number in theseries called f(n),
+0.0854 0.4317 0.9397 0.4522	then this pth member of the series called f(n) will have, as its
+0.0854 0.4535 0.9422 0.4740	image or representative in fi(n), the number f(r), i.e. the value
+0.0879 0.4753 0.9422 0.4957	of f(n) when n=r. This number f(r) will constitute, of
+0.0879 0.4956 0.9422 0.5175	course, the pth member of fi(n), and will occupy, in the series
+0.0879 0.5189 0.9422 0.5393	called f(n), the very same relative place which f(p) occupies
+0.0879 0.5407 0.5000 0.5596	in the original number-series.
+0.1181 0.5625 0.9422 0.5829	Precisely so, fi(n) contains, as a part of itself, its own image
+0.0879 0.5828 0.9397 0.6032	as it is in f(n) and also as it is in the original series. And
+0.0879 0.6047 0.9422 0.6250	this new image may be called f‹(n); and so on without end."
+0.0879 0.6265 0.9422 0.6483	Hence, one process of self-representation inevitably determines
+0.0879 0.6483 0.9422 0.6686	an endless Kette altogether parallel to our series of maps
+0.0879 0.6701 0.9447 0.6904	within maps of England. The general structure and develop-
+0.0879 0.6919 0.9422 0.7122	ment of any self-representative system of the present type
+0.0878 0.7111 0.9399 0.7355	have now been not only illustrated, but precisely defined and
+0.0905 0.7355 0.9447 0.7558	developed. Self-representation, of the type here in ques-
+0.0879 0.7544 0.9447 0.7776	tion, creates, at one stroke, an infinite chain of self-represen-
+0.0879 0.7775 0.5754 0.7980	tations within self-representations.
+0.1181 0.8227 0.9447 0.8430	1 On the properties of a Kette, see further in addition to Dedekind,
+0.0905 0.8445 0.9447 0.8634	Schroeder, in the latter's Algebra der Relative, in the 3d Vol. of his
+0.0930 0.8663 0.7739 0.8838	Logik, pp. 345-404. Compare Borel, op. cit., pp. 104-106.
